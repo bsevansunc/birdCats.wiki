@@ -1,7 +1,7 @@
 For now, I'll use this space as a field "notebook" to keep track of who was visited when, and what I did at each house.
 
 
-**Monday, June 6** (tentative)
+**Monday, June 6**
 
 LEONTES- I put out a camera in a bush opposite the CACH nestbox (occupied by HOWR) that's not visible from the path. Tesa was very enthusiastic, but was very distracting during the re-sight. She also mentioned that she has not been reporting her re-sighting of a Robin that has been hanging around. I did re-sighting, point-count, cat transect, and put out the camera. Short re-sighting. No cats (though Tesa mentioned tat cats are fed regularly around the corner).
 
