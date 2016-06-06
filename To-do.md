@@ -4,3 +4,6 @@ Generally: cameras, locks, keys, cards, batteries, data sheets, playback, previo
 **Sunday, June 5**
 Cameras, locks, keys, cards, batteries, data sheets, previously banded (for Mon, Tue).
 Need tomorrow morning: playback, directions printout.
+
+**Monday, June 6**
+Need for tomorrow morning: directions, double-check order.
