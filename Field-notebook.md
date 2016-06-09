@@ -30,8 +30,15 @@ STURCAR- Lynne was not home, so I let myself in the yard. Set up the camera in a
 
 **Thursday, June 9**
 
-FISHFER- Hopefully early. Arlington, VA
+FISHFER- Arrived at 7am. Put up the camera in her side yard. She said she is aware of two cats that use the yard. I saw one on the cat transect (white and furry). I re-sighted a song sparrow (A,PK--incidental, not during re-sighting). Cooper's Hawk was hunting during point count.
 
-SILLSCO- Call ahead! Takoma Park, MD
+SILLSCO- Camera here had a great view of the entire yard, but he said he may be moving firewood piles over the weekend, so I may get a thousand pictures. Hopefully the battery lasts. Saw one cat, but incidental, not on transect (tuxedo). Re-sighted one GRCA and one SOSP. Haven't checked when they were banded yet. Point-counted, too.
 
-BRIGKIM- Makeup date. Pasadena, MD
+BRIGKIM- Said hi to the kids (parents were not home). There was a perfect spot to put the camera but no tree, so I put some buckets together and attached the camera. Hopefully it does not end up falling over, but I filled them with rocks, so hopefully they will be steady. Camera points all the way down the fence line--looks perfect for a corridor. Saw no cats or banded birds during transect/re-sighting. Did a point count. CAN I GET THIS CAMERA THU?
+
+
+**Friday, June 10**
+
+KEYESUS- 9am, Darnestown, MD (out past Potomac)
+
+EGANMAR- 11am or so, Bethesda, MD
