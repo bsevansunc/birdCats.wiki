@@ -21,8 +21,17 @@ Driving to BRIGKIM and encountered worst traffic of my life. Sat essentially mot
 
 **Wednesday, June 8**
 
-MANNJAN- 7:30am, 2922 Tennyson St NW near Chevy Chase, DC.
+MANNJAN- Helpful, lots of birds at her feeders. She has two cats that she knows of in the area--Clem and Angie, who both frequent her yard. Put up the camera, cat transect revealed one cat. Point count, re-sighted (no luck).
 
-ZAMBTRA- 10am (may not be home), 3712 Underwood Street, Chevy Chase, MD.
+ZAMBTRA- Has a young son. I put up the camera in the corner of the yard (she told me afterwards that the cats do tend to go back there as well as the neighborhood children sometimes). I saw a color-banded CAWR singing over a bush in the front yard (with peeping coming from in the bush) during point-count. A, Pu/R. Not on the sheet, so she checked--banded this year. I'll have to find a way to get this year's birds on my list, too. Re-found the bird down the block during re-sighting plus an AMRO (also not on sheet-- A, O/G. Saw two cats on cat transect plus one additional incidental. Traci said that toward the end of June/first half of July (I think) there is going to be some construction on her house which may affect cat activity. Shouldn't be an issue (July site #35).
 
-STURCAR- Anytime (out of town), 58D Crescent Rd, Greenbelt, MD.
+STURCAR- Lynne was not home, so I let myself in the yard. Set up the camera in a great spot (if I do say so myself), but it was low on batteries. I switched them out and it was still just as low, so hopefully it makes it the week. Saw nothing during re-sighting but one incidental re-sight of a CACH during point-count. Checked with Des, and it was this year's male (not on my list). Cat transect yielded no cats, but saw two incidentally while doing re-sighting (one was in Lynne's yard). Very windy, so PC and RS were difficult.
+
+
+**Thursday, June 9**
+
+FISHFER- Hopefully early. Arlington, VA
+
+SILLSCO- Call ahead! Takoma Park, MD
+
+BRIGKIM- Makeup date. Pasadena, MD
