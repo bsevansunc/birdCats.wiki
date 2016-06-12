@@ -39,6 +39,22 @@ BRIGKIM- Said hi to the kids (parents were not home). There was a perfect spot t
 
 **Friday, June 10**
 
-KEYESUS- 9am, Darnestown, MD (out past Potomac)
+KEYESUS- Susan and her husband were very friendly (and brought out their cockatoo and parrot to greet me). Susan said she used to see a cat around, but hasn't seen it in a long time. I put the camera facing the side yard where she said wildlife often travels. Point-counted. My transect yielded no cats, and I found 4 banded birds (one incidental, three during re-sighting), including one CACH that I never saw well enough to positively ID. Green-left was all I got. Great yard.
 
-EGANMAR- 11am or so, Bethesda, MD
+EGANMAR- Margarita was very accommodating. Her backyard had no large trees, so I tried to make do with a small one facing the gate. I will probably get lots of pictures of people, but we'll see. Re-sighted one banded cardinal (from this year). Point-counted. Saw no cats on the transect or incidentally. Neighborhood seemed to be mostly elderly people.
+
+
+**Monday, June 13**
+
+LEONTES- Collecting. Early morning, grab camera, do re-sighting, transect.
+
+ONTAHOU- Deploying. Check for Karen (manager). If she's not there, do transect, PC, RS, then check. Camera.
+
+GECACAR- Deploying. Out of town. Do both RS and PC.
+
+BURDROB- Deploying. Do both RS and PC.
+
+BUISNOR- Collecting. Do RS.
+
+SALOSHE- Collecting. Do RS.
+
