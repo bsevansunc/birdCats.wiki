@@ -58,3 +58,28 @@ BUISNOR- Collecting. Do RS.
 
 SALOSHE- Collecting. Do RS.
 
+
+**Tuesday, June 14**
+
+PIROELA- Started in DC, grabbed camera from backyard and did a cat transect (nothing) and RS (HOWR and F NOCA)
+
+KESTSAB- Headed into the city set up camera in Meyer Kestnbaum's front garden. We'll see if we get anything here. He said most banding occurs across the street in Rock Creek Park (oddly), so after cat transect (nothing) and PC I headed over there for re-sighting (one AMRO and one SOSP).
+
+MOLIKAR- Then drove out to North Beach and grabbed the camera. No cats on the transect, but two incidental (one tabby, one small dark tabby, both with collars). Re-sighting turned up nothing.
+
+TATEJUA- Drove up to Annapolis and set up camera in the Tate's backyard. Good spot. They said they occasionally see cats and chase them away. No cats on transect. PC. Re-sighting yielded two banded male NOCAs and a HOWR.
+
+COLSKAT- Set up in Kathy's yard in Columbia. She said the neighbors built a fence so they could put their cat outside. She has not seen it leave the yard. PC. Cat transect yielded nothing. Re-sighting yielded one banded CACH. Look up for complete band info.
+
+
+**Wednesday, June 15**
+
+ZAMBTRA- Started in Chevy Chase. Grabbed the camera, did a cat transect (nothing) and re-sighting (saw CAWR from last time again).
+
+STURCAR- Grabbed the camera from Greenbelt. Did cat transect (one gray-tabby, may be same as one labeld "dark gray" last time). Re-sighted and saw two banded CACHs. I'll have to check on the full combos/band #.
+
+MANNJAN- Grabbed camera, cat transect (nothing), re-sighting (nothing). Incidental cat sightings of "Clem" (black cat) and a tuxedo cat.
+
+BROWANNDC- Put up a camera at the condo downtown after talking to front desk person and manager. Ann showed up right before I set it up, so she saw where I put it (near some guys working on a pipe--hopefully there are not hundreds of photos of them). I did a cat transect (nothing), point-count, and re-sighting. Saw a banded GRCA. One incidental cat during re-sighting (furry and black).
+
+NEWBCAR- Finally, drove out to Oakton. Did a cat transect (nothing), then Carine arrived and talked for a while. Finally put the camera up facing up the driveway. Hopefully that does not cause an issue. Apparently no cats come near the house that she is aware of. I did a PC and RS (re-sighted a banded HOWR and AMRO).
