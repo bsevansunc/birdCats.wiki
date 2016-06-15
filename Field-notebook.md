@@ -46,17 +46,17 @@ EGANMAR- Margarita was very accommodating. Her backyard had no large trees, so I
 
 **Monday, June 13**
 
-LEONTES- Collecting. Early morning, grab camera, do re-sighting, transect.
+LEONTES- Grabbed camera. It was not on when I opened it. It had run out of batteries the day before. Cat transect and re-sighting yielded nothing.
 
-ONTAHOU- Deploying. Check for Karen (manager). If she's not there, do transect, PC, RS, then check. Camera.
+ONTAHOU- Spoke briefly with Karen (manager), then set up camera along the Southern edge of the property near the SW corner. Re-sighting yielded a GRCA and a SOSP. PC. Nothing on cat transect.
 
-GECACAR- Deploying. Out of town. Do both RS and PC.
+GECACAR- No one was home as expected. I set up the camera. Feel a little iffy about the placement. Saw one incidental banded CACH while setting up, nothing on re-sighting. PC. No cats on transect or incidentally.
 
-BURDROB- Deploying. Do both RS and PC.
+BURDROB- Robyn was unexpectedly not home. Got an email from her saying she is in Florida taking care of sick parent. Set up the camera, PCed, cat transect had no cats, and RSed three birds- NOCA, GRCA, HOWR.
 
-BUISNOR- Collecting. Do RS.
+BUISNOR- Grabbed camera from Nori. No cats on transect. Saw my mystery NOCA from last week--no red, that was my mistake. Just G on right. Once again, saw no aluminum. Male. Also saw a banded CACH.
 
-SALOSHE- Collecting. Do RS.
+SALOSHE- Got camera. Cat transect had nothing. Once again, there were not too many birds around. Nothing re-sighted. Checked camera and most of the night pictures are pitch black due to a malfunctioning infra-red flash for some reason. It worked on the last night though--go figure.
 
 
 **Tuesday, June 14**
