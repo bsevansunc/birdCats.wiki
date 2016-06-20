@@ -83,3 +83,18 @@ MANNJAN- Grabbed camera, cat transect (nothing), re-sighting (nothing). Incident
 BROWANNDC- Put up a camera at the condo downtown after talking to front desk person and manager. Ann showed up right before I set it up, so she saw where I put it (near some guys working on a pipe--hopefully there are not hundreds of photos of them). I did a cat transect (nothing), point-count, and re-sighting. Saw a banded GRCA. One incidental cat during re-sighting (furry and black).
 
 NEWBCAR- Finally, drove out to Oakton. Did a cat transect (nothing), then Carine arrived and talked for a while. Finally put the camera up facing up the driveway. Hopefully that does not cause an issue. Apparently no cats come near the house that she is aware of. I did a PC and RS (re-sighted a banded HOWR and AMRO).
+
+
+**Monday, June 20**
+
+CAMPROS- Put out camera. Ross said there are some cats in the neighborhood. I saw one incidentally, not on transect. Nothing on transect. iPod ran out, so I decided not to do resights (though I did see a banded GRCA and AMRO). PC
+
+BEALTOM- Nothing on cat transect. PC. Tom said he has a cat. I put out the camera, saw the cat. Did re-sighting and saw a banded NOCA (RSI) and CARW (RST).
+
+ONTAHOU- Grabbed camera, re-sighted both birds from last time (SOSP and GRCA), nothing on transect.
+
+MISSED- Ed's house was being gutted, so I assume he doesn't live there anymore. I re-sighted for banded birds (nothing), cat transected (one dark-looking siamese and one tabby/white incidental), PC.
+
+GECACAR- Removed camera, re-sighted CACH, cat transect had nothing but I saw one incidental (gray/tabby/white)
+
+BURDROB- Grabbed camera. Re-sighted two SOSPs, nothing on cat transect.
