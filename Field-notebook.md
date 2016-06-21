@@ -98,3 +98,18 @@ MISSED- Ed's house was being gutted, so I assume he doesn't live there anymore. 
 GECACAR- Removed camera, re-sighted CACH, cat transect had nothing but I saw one incidental (gray/tabby/white)
 
 BURDROB- Grabbed camera. Re-sighted two SOSPs, nothing on cat transect.
+
+
+** Tuesday, June 21**
+
+JACOMER- Meredith wasn't home, so I set up the camera in the back. Iffy position, might catch cars going by. PC-ed, transected, and RS-ed. I saw potentially three different catbirds and a song sparrow.
+
+KESTSAB- The camera was tilted down when I retrieved it, so hopefully I got at least some nights of correct positioning. Meyer said it was not like that yesterday, but we'll see. I saw nothing on the transect and re-sighted a SOSP, AMRO, and partially a CARW on the RSing. We'll see if I can figure out the CARW.
+
+PERRCHR- Chrissy was having her septic tank pumped when I arrived, so it smelled horrible and there was a deafeningly loud noise. I opted to do the PC and RS-ing next time. Nothing on the cat transect. I did incidentally re-sight a CACH and female NOCA.
+
+BROWANNMD- I set up the camera behind Ann's Annapolis row house. Iffy spot. No cats. PC-ed. I re-sighted a HOWR and the two CACH parents that have their second brood of the season there (!)
+
+TATEJUA- I grabbed the camera and did a cat transect, but did not do re-sighting since it looked like it was about to start pouring and I had no jacket.
+
+COLSKAT- It was pouring insanely hard by the time I got to Kathy's, so I drove the cat transect very slowly. Then I ran out and grabbed the camera (getting soaked in the process). I did not bother trying to re-sight.
