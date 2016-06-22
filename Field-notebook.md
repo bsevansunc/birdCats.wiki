@@ -118,3 +118,16 @@ BROWANNMD- I set up the camera behind Ann's Annapolis row house. Iffy spot. No c
 TATEJUA- I grabbed the camera and did a cat transect, but did not do re-sighting since it looked like it was about to start pouring and I had no jacket.
 
 COLSKAT- It was pouring insanely hard by the time I got to Kathy's, so I drove the cat transect very slowly. Then I ran out and grabbed the camera (getting soaked in the process). I did not bother trying to re-sight.
+
+
+**Wednesday, June 22**
+
+REITBOB- Went to Bob's first. No one was home, so I put up the camera. PC-ed, TS-ed and RS-ed. No cats. Re-sighted three SOSPs.
+
+BROWANNDC- Made the horrible drive into DC to grab Ann's camera. Did a cat transect and RS-ed. I re-sighted the same GRCA from last time and nothing else.
+
+STUECHR- At Chris's (also no one home) I opted to put the camera on the right side of the house, though she said they often see wildlife on the other side, since the yard is fenced and I found what looks like it should be a good little corridor. PC-ed, TS-ed (no cats) and RS-ed (GRCA and NOCA).
+
+NEWBCAR- Grabbed the camera and did a transect, but nothing else.
+
+VONGJEN- Did the works. She wasn't home, so I let myself in the back. RS-ed two catbirds.
