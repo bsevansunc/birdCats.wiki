@@ -85,6 +85,11 @@ BROWANNDC- Put up a camera at the condo downtown after talking to front desk per
 NEWBCAR- Finally, drove out to Oakton. Did a cat transect (nothing), then Carine arrived and talked for a while. Finally put the camera up facing up the driveway. Hopefully that does not cause an issue. Apparently no cats come near the house that she is aware of. I did a PC and RS (re-sighted a banded HOWR and AMRO).
 
 
+**Thursday, June 16**
+
+**Friday, June 17**
+
+
 **Monday, June 20**
 
 CAMPROS- Put out camera. Ross said there are some cats in the neighborhood. I saw one incidentally, not on transect. Nothing on transect. iPod ran out, so I decided not to do resights (though I did see a banded GRCA and AMRO). PC
@@ -95,12 +100,12 @@ ONTAHOU- Grabbed camera, re-sighted both birds from last time (SOSP and GRCA), n
 
 MISSED- Ed's house was being gutted, so I assume he doesn't live there anymore. I re-sighted for banded birds (nothing), cat transected (one dark-looking siamese and one tabby/white incidental), PC.
 
-GECACAR- Removed camera, re-sighted CACH, cat transect had nothing but I saw one incidental (gray/tabby/white)
+GECACAR- Removed camera, re-sighted CACH, cat transect had nothing but I saw one incidental (gray/tabby/white). A neighbor told me that cat has a sibling that hangs around.
 
 BURDROB- Grabbed camera. Re-sighted two SOSPs, nothing on cat transect.
 
 
-** Tuesday, June 21**
+**Tuesday, June 21**
 
 JACOMER- Meredith wasn't home, so I set up the camera in the back. Iffy position, might catch cars going by. PC-ed, transected, and RS-ed. I saw potentially three different catbirds and a song sparrow.
 
