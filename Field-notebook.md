@@ -131,3 +131,20 @@ STUECHR- At Chris's (also no one home) I opted to put the camera on the right si
 NEWBCAR- Grabbed the camera and did a transect, but nothing else.
 
 VONGJEN- Did the works. She wasn't home, so I let myself in the back. RS-ed two catbirds.
+
+
+**Thursday, June 23**
+
+FARYSIM- It was raining when I arrived. I grabbed the camera and did a cat transect, but nothing else. No cats.
+
+OLONMAR- I did a cat transect and nothing else. Still raining. No cats.
+
+WOLFAMY- I did a cat transect and nothing else. Still raining. No cats.
+
+PADORAM- I set up the camera in her front yard. She claims there are cats (as well as foxes, etc) that use the front yard. Transect had no cats. It had stopped raining so I PC-ed and RS-ed. Re-sighting turned up a banded SOSP, M NOCA, and CARW.
+
+LANDCEL- PC-ed, TS-ed only. Grabbed the camera, which was not running when I picked it up.
+
+GERYERI- Did a TS and RS-ed. Found one banded SOSP.
+
+OLONMAR- Returned to OLONMAR now that the rain had died down to do re-sighting. One CARW.
