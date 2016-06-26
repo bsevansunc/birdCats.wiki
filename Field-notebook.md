@@ -156,6 +156,6 @@ STANJEF- Picked up the camera and did re-sighting, transect. No banded birds or 
 
 CLARCOL- Set up the camera, though Colin was not home. Iffy little spot in the bushes. I walked a transect and PC-ed but did not re-sight because my parking spot was illegal and I didn't want to leave it. I'll have to find a better way to deal with this.
 
-BARBJER- Drove way out and set up the camera. No cats on transect. PC-ed. RS-ing turned up no banded birds.
+BARBJER- Drove way out and set up the camera. No cats on transect. PC-ed. RS-ing turned up no banded birds. Jerri and her husband said they used to have cats around, but have not seen any in a while.
 
 CAMPGLO- Grabbed the camera, TS-ed, RS-ed. No banded birds, no cats.
