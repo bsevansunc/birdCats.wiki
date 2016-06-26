@@ -148,3 +148,14 @@ LANDCEL- PC-ed, TS-ed only. Grabbed the camera, which was not running when I pic
 GERYERI- Did a TS and RS-ed. Found one banded SOSP.
 
 OLONMAR- Returned to OLONMAR now that the rain had died down to do re-sighting. One CARW.
+
+
+**Friday, June 24**
+
+STANJEF- Picked up the camera and did re-sighting, transect. No banded birds or cats.
+
+CLARCOL- Set up the camera, though Colin was not home. Iffy little spot in the bushes. I walked a transect and PC-ed but did not re-sight because my parking spot was illegal and I didn't want to leave it. I'll have to find a better way to deal with this.
+
+BARBJER- Drove way out and set up the camera. No cats on transect. PC-ed. RS-ing turned up no banded birds.
+
+CAMPGLO- Grabbed the camera, TS-ed, RS-ed. No banded birds, no cats.
