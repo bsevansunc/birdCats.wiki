@@ -159,3 +159,18 @@ CLARCOL- Set up the camera, though Colin was not home. Iffy little spot in the b
 BARBJER- Drove way out and set up the camera. No cats on transect. PC-ed. RS-ing turned up no banded birds. Jerri and her husband said they used to have cats around, but have not seen any in a while.
 
 CAMPGLO- Grabbed the camera, TS-ed, RS-ed. No banded birds, no cats.
+
+
+**Monday, June 27**
+
+STEWBET- Set up at Beth's (forgot to take a point for the camera). TS, PC, RS. Re-sighted a CACH, SOSP and HOWR. Saw no cats (and she said she doesn't see them).
+
+CAMPROS- Picked up the camera. Re-sighted a NOCA and two GRCAs during re-sighting. TS yielded no cats.
+
+BLOCDAV- Set up at David's. Saw one incidental cat (black), but none on transect. PC. RS-ed an AMRO and two SOSPs. He said he does occasionally get cats in his yard.
+
+BEALTOM- Picked up the camera. PC-ed. No RSing. TS had no cats, and I didn't see his around either.
+
+MISSED- RS-ed and TS-ed. No banded birds, no cats. Though I noticed a nearby house has a water dish out on the doorstep.
+
+MORRCHR- Way out in the boondocks. No one was home so I wandered around and set up the camera in the back corner. PC-ed and TS-ed. No cats. Didn't do RS-ing, though I incidentally saw a banded CACH.
