@@ -174,3 +174,18 @@ BEALTOM- Picked up the camera. PC-ed. No RSing. TS had no cats, and I didn't see
 MISSED- RS-ed and TS-ed. No banded birds, no cats. Though I noticed a nearby house has a water dish out on the doorstep.
 
 MORRCHR- Way out in the boondocks. No one was home so I wandered around and set up the camera in the back corner. PC-ed and TS-ed. No cats. Didn't do RS-ing, though I incidentally saw a banded CACH.
+
+
+**Tuesday, June 28**
+
+SCHLROB- Started the day at Robin's up near Baltimore. Set up, walked a transect, PC-ed and RS-ed. No banded birds despite plenty of chickadees and NOCAs. Plus a couple of CARWs right next to the house. No cats.
+
+MOSMCAR- Next I went to Pasadena and set up. I PC-ed and TS-ed but no RS-ing there today. No cats.
+
+BROWANNMD- I picked up the camera and walked a transect, but nothing else. No cats. One re-sighted CACH (the orange-band one). Double check--did I fill out a sheet for this?
+
+PERRCHR- Grabbed the camera, TS, PC, short RS. No cats. One banded CACH.
+
+PHARAIM- Set up on the side of the house. PC-ed and TS-ed, though this site is hard because it is right on a very busy road with no sidewalks. No cats.
+
+JACOMER- Picked up the camera. TS. PC. Incidentally re-sighted a banded SOSP and GRCA. No cats.
