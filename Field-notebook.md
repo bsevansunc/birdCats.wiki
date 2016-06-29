@@ -189,3 +189,18 @@ PERRCHR- Grabbed the camera, TS, PC, short RS. No cats. One banded CACH.
 PHARAIM- Set up on the side of the house. PC-ed and TS-ed, though this site is hard because it is right on a very busy road with no sidewalks. No cats.
 
 JACOMER- Picked up the camera. TS. PC. Incidentally re-sighted a banded SOSP and GRCA. No cats.
+
+
+**Wednesday, June 29**
+
+VONGJEN- Picked up the camera and did re-sighting. Saw a banded GRCA. No cats on TS.
+
+STUECHR- Picked up the camera. I'll have to angle it further left next time, pictures did not turn out great. TS and nothing else. No cats.
+
+WILLTER- Set up camera. No cats on TS, but one black incidental. PC. RS-ed two banded NOCAs and a HOWR. She said she definitely sees cats.
+
+OBRICHR- Set up camera, though she was not home. TS. PC. No cats.
+
+BALASUC- Set up the camera. She and her son came out and chatted for a while, so I decided not to spend more time. TS-ed (no cats) and left. She said she hasn't seen any cats in a while, though they used to have one nearby.
+
+REITBOB- Grabbed the camera. TS had one cat--dark (tabby?) with white bib. Nothing else.
