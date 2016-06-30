@@ -204,3 +204,14 @@ OBRICHR- Set up camera, though she was not home. TS. PC. No cats.
 BALASUC- Set up the camera. She and her son came out and chatted for a while, so I decided not to spend more time. TS-ed (no cats) and left. She said she hasn't seen any cats in a while, though they used to have one nearby.
 
 REITBOB- Grabbed the camera. TS had one cat--dark (tabby?) with white bib. Nothing else.
+
+
+**Thursday, June 30**
+
+OLONMAR- Did a cat transect, PC, and RS. No banded birds and no cats.
+
+WOLFKAR- TS-ed and PC-ed but opted not to RS because of the noise from Conn Ave. I'll go back at a less peak time. No cats.
+
+PADORAM- Grabbed the camera. RS-ed and saw SOSP and CARW. TS-ed, no cats.
+
+MCDOELI- Set up behind the house outside the fence. I saw no cat on the TS, but they have an outdoor cat that I saw incidentally. Claire said it doesn't go after birds, but her husband said he has seen that. I saw one SOSP while RS-ing. PC-ed.
