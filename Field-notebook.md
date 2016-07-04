@@ -215,3 +215,29 @@ WOLFKAR- TS-ed and PC-ed but opted not to RS because of the noise from Conn Ave.
 PADORAM- Grabbed the camera. RS-ed and saw SOSP and CARW. TS-ed, no cats.
 
 MCDOELI- Set up behind the house outside the fence. I saw no cat on the TS, but they have an outdoor cat that I saw incidentally. Claire said it doesn't go after birds, but her husband said he has seen that. I saw one SOSP while RS-ing. PC-ed.
+
+
+**Friday, July 1**
+
+BARBJER- Grabbed the camera and did re-sighting. No cats on TS.
+
+ROHRSAL- Set up, RS, PC, TS. She said she has 5 cats that hang out on the property. The camera is facing the barn, so  imagine I'll probably get all of them.
+
+VERSBET- Set up, PC, TS. Batteries were low for some reason, but had no extras. Hopefully it lasts. She said a neighbors claims to have seen a coyote and she has seen a cat with kittens.
+
+CLARCOL- Grabbed the camera, TS, RS.
+
+
+**Monday, July 4**
+
+STEWBET- TS, PC, grabbed camera. No cats.
+
+REITBOB- TS, PC, RS, set up. No cats.
+
+BLOCDAV- Grabbed the camera. Second time in a row here that I had no cats on the TS but saw one afterwards. In fact, this time there were three afterwards. One black, no collar. One siamese with a collar, and one tortoiseshell with a collar. RS-ed.
+
+MANNJAN- Set up, TS-ed (no cats) and PC. She said the black cat (Clem) is on vacation with the family and will not be around this month.
+
+EGANMAR- Set up, TS-ed (one tuxedo cat), and RS-ed.
+
+MORRCHR- Grabbed the camera, talked to Mike. TS-ed and RS-ed but it started to rain so there was not much activity. No cats. One banded CACH, but I doubt I got enough to make a call.
