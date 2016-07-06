@@ -241,3 +241,16 @@ MANNJAN- Set up, TS-ed (no cats) and PC. She said the black cat (Clem) is on vac
 EGANMAR- Set up, TS-ed (one tuxedo cat), and RS-ed.
 
 MORRCHR- Grabbed the camera, talked to Mike. TS-ed and RS-ed but it started to rain so there was not much activity. No cats. One banded CACH, but I doubt I got enough to make a call.
+
+
+**Tuesday, July 5**
+
+BROWANNMD- Set up the camera and did a point count (plus TS). No cats.
+
+PHARAIM- Grabbed the camera and RS-ed and TS-ed. However, at this location, you can't really walk along the road safely (though I did it for the transect). So I stuck to the yard for resights. No cats.
+
+MOSMCAR- Picked up the camera (which appeared to have shifted slightly) and did a TS (no cats) and RS-ing. Lots of banded birds. Banding must have happened since the last time I was there.
+
+BRIGKIM- Once again, no one was home, so I set up the camera. TS-ed (no cats) and PC-ed.
+
+SCHLROB- Picked up the camera, TS-ed (no cats), and RS-ed.
