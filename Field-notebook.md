@@ -254,3 +254,18 @@ MOSMCAR- Picked up the camera (which appeared to have shifted slightly) and did 
 BRIGKIM- Once again, no one was home, so I set up the camera. TS-ed (no cats) and PC-ed.
 
 SCHLROB- Picked up the camera, TS-ed (no cats), and RS-ed.
+
+
+**Wednesday, July 6**
+
+SILLSCO- Set up, TS, PC. No cats.
+
+BALASUC- Picked up, PC, TS, RS. No cats. No banded birds.
+
+OBRICH- Picked up, TS, RS. No cats.
+
+CAMPGLO- Set up, TS, PC. One light gray tabby on transect, no collar.
+
+WILLTER- Picked up, TS. Nothing else.
+
+VONGJEN- Set up, TS. Nothing else.
